@@ -1,6 +1,6 @@
 # Engram
 
-[![Deno](https://github.com/petermichon/engram/actions/workflows/deno.yml/badge.svg)](https://github.com/petermichon/engram/actions/workflows/deno.yml)
+[![Deno](https://github.com/pxmr/engram/actions/workflows/deno.yml/badge.svg)](https://github.com/pxmr/engram/actions/workflows/deno.yml)
 
 Engram is a simple code generator for creating in‑place algorithms in JavaScript.
 
