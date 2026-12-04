@@ -6,10 +6,11 @@ Engram is a simple code generator for creating in‑place algorithms in JavaScri
 
 ## Usage
 
-Here is a basic example written in TypeScript
+Here is a basic example written in TypeScript. The package is no longer
+published to JSR; import it from the source tree.
 
 ```ts
-import * as engram from "@petermichon/engram";
+import * as engram from "./src/mod.ts";
 
 function main() {
   const bytecode: [string, number][] = [
